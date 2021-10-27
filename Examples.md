@@ -1,0 +1,101 @@
+The ``science`` style:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig1.jpg" width="500">
+
+The ``science`` + ``grid`` styles:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig11.jpg" width="500">
+
+The ``science`` + ``ieee`` styles for IEEE papers:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig2a.jpg" width="500">
+
+   - IEEE requires figures to be readable when printed in black and white. The ``ieee`` style also sets the figure width to fit within one column of an IEEE paper.
+
+The ``science`` + ``nature`` styles for Nature articles:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig2c.jpg" width="500">
+
+   - Nature recommends sans-serif fonts.
+
+The ``science`` + ``scatter`` styles for scatter plots:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig3.jpg" width="500">
+
+The ``science`` + ``notebook`` styles for Jupyter notebooks:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig10.jpg" width="500">
+
+You can also combine these styles with the other styles that come with Matplotlib. For example, the ``dark_background`` + ``science`` + ``high-vis`` styles:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig5.jpg" width="500">
+
+**Note:** See the ``examples/`` directory for more!
+
+CJK Fonts
+---------
+
+Traditional Chinese (`science` + `no-latex` + `cjk-tc-font`):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig14a.jpg" width="500">
+
+Simplified Chinese (`science` + `no-latex` + `cjk-sc-font`):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig14b.jpg" width="500">
+
+Japanese (`science` + `no-latex` + `cjk-jp-font`):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig14c.jpg" width="500">
+
+Korean (`science` + `no-latex` + `cjk-kr-font`):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig14d.jpg" width="500">
+
+See the [FAQ](https://github.com/garrettj403/SciencePlots#faq) for information on installing CJK fonts.
+
+Other Languages
+---------------
+
+Russian/cyrillic (`science` + `russian-font`):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig16.jpg" width="500">
+
+Color Blind Safe Color Cycles
+-----------------------------
+
+The ``bright`` color cycle (7 colors):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig6.jpg" width="500">
+
+The ``vibrant`` color cycle (7 colors):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig7.jpg" width="500">
+
+The ``muted`` color cycle (10 colors):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig8.jpg" width="500">
+
+The ``high-contrast`` color cycle (3 colors):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig12.jpg" width="500">
+
+The ``light`` color cycle (9 colors):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig13.jpg" width="500">
+
+**Note:** These color cycles are from [Paul Tol's website](https://personal.sron.nl/~pault/).
+
+Other Color Cycles
+------------------
+
+The ``std-colors`` color cycle (used to override other color cycles, e.g., the color cycle from ``ieee``):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig2b.jpg" width="500">
+
+The ``high-vis`` color cycle:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig4.jpg" width="500">
+
+The ``retro`` color cycle:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig9.jpg" width="500">
