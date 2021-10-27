@@ -1,0 +1,5 @@
+* [Home](https://github.com/garrettj403/SciencePlots/wiki)
+* [Getting Started](https://github.com/garrettj403/SciencePlots/wiki/Getting-Started)
+* [Using the Styles](https://github.com/garrettj403/SciencePlots/wiki/Using-the-Styles)
+* [Examples](https://github.com/garrettj403/SciencePlots/wiki/Examples)
+* [FAQ](https://github.com/garrettj403/SciencePlots/wiki/FAQ)
