@@ -1,0 +1,1 @@
+[`SciencePlots`](https://github.com/garrettj403/SciencePlots): Matplotlib styles for scientific figures
