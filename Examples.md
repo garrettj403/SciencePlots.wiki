@@ -1,3 +1,6 @@
+Basic Styles
+============
+
 The ``science`` style:
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig1.jpg" width="500">
@@ -5,6 +8,17 @@ The ``science`` style:
 The ``science`` + ``grid`` styles:
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig11.jpg" width="500">
+
+The ``science`` + ``scatter`` styles for scatter plots:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig3.jpg" width="500">
+
+The ``science`` + ``notebook`` styles for Jupyter notebooks:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig10.jpg" width="500">
+
+Styles for Specific Academic Journals
+=====================================
 
 The ``science`` + ``ieee`` styles for IEEE papers:
 
@@ -18,50 +32,51 @@ The ``science`` + ``nature`` styles for Nature articles:
 
    - Nature recommends sans-serif fonts.
 
-The ``science`` + ``scatter`` styles for scatter plots:
+Support for Other Languages
+===========================
 
-<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig3.jpg" width="500">
+See the [FAQ](https://github.com/garrettj403/SciencePlots#faq) for information on installing CJK fonts.
 
-The ``science`` + ``notebook`` styles for Jupyter notebooks:
-
-<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig10.jpg" width="500">
-
-You can also combine these styles with the other styles that come with Matplotlib. For example, the ``dark_background`` + ``science`` + ``high-vis`` styles:
-
-<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig5.jpg" width="500">
-
-**Note:** See the ``examples/`` directory for more!
-
-CJK Fonts
----------
+Traditional Chinese
+-------------------
 
 Traditional Chinese (`science` + `no-latex` + `cjk-tc-font`):
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig14a.jpg" width="500">
 
+Simplified Chinese
+------------------
+
 Simplified Chinese (`science` + `no-latex` + `cjk-sc-font`):
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig14b.jpg" width="500">
+
+Japanese
+--------
 
 Japanese (`science` + `no-latex` + `cjk-jp-font`):
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig14c.jpg" width="500">
 
+Korean
+------
+
 Korean (`science` + `no-latex` + `cjk-kr-font`):
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig14d.jpg" width="500">
 
-See the [FAQ](https://github.com/garrettj403/SciencePlots#faq) for information on installing CJK fonts.
-
-Other Languages
----------------
+Russian
+-------
 
 Russian/cyrillic (`science` + `russian-font`):
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig16.jpg" width="500">
 
-Color Blind Safe Color Cycles
------------------------------
+Color Cycles
+============
+
+Color Blind Safe
+----------------
 
 The ``bright`` color cycle (7 colors):
 
@@ -85,8 +100,8 @@ The ``light`` color cycle (9 colors):
 
 **Note:** These color cycles are from [Paul Tol's website](https://personal.sron.nl/~pault/).
 
-Other Color Cycles
-------------------
+Other
+-----
 
 The ``std-colors`` color cycle (used to override other color cycles, e.g., the color cycle from ``ieee``):
 
