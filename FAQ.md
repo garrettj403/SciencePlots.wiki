@@ -66,7 +66,7 @@ Installing SciencePlots manually
    - You should get back something like ``/home/garrett/.matplotlib``. You would then put the ``*.mplstyle`` files in ``/home/garrett/.matplotlib/stylelib/`` (you may need to create the ``stylelib`` directory):
 
       ```bash
-      cp styles/*/*.mplstyle ~/.matplotlib/stylelib/
+      cp styles/*.mplstyle ~/.matplotlib/stylelib/ && cp styles/*/*.mplstyle ~/.matplotlib/stylelib/
       ```
 
 Using different fonts
