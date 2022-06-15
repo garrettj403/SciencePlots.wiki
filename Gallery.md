@@ -25,7 +25,7 @@ The ``science`` + ``ieee`` styles for IEEE papers:
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig2a.jpg" width="500">
 
    - IEEE requires figures to be readable when printed in black and white. The ``ieee`` style also sets the figure width to fit within one column of an IEEE paper and the resolution to 600 DPI.
-   - Note: The IEEE style will make your figures massive if you use it with ``plt.show()``. To get around this, you can add ``plt.rcParams.update({'figure.dpi': '125'})`` to the top of your script (see [issue](https://github.com/garrettj403/SciencePlots/issues/60)).
+   - Note: The IEEE style will make your figures massive if you use it with ``plt.show()``. To get around this, you can add ``plt.rcParams.update({'figure.dpi': '100'})`` to the top of your script (see [issue](https://github.com/garrettj403/SciencePlots/issues/60)).
 
 The ``science`` + ``nature`` styles for Nature articles:
 
