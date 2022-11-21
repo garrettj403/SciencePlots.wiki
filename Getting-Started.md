@@ -13,7 +13,7 @@ cd SciencePlots
 pip install -e .
 ```
 
-The pip installation will automatically move all of the Matplotlib style files `*.mplstyle` into the appropriate directory on your computer.
+Import the package with `import scienceplots` and Matplotlib will be able to find specified styles.
 
 **Notes:** 
 - SciencePlots requires Latex ([see Latex installation instructions](https://github.com/garrettj403/SciencePlots#faq)). 
