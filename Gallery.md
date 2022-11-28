@@ -73,6 +73,13 @@ Russian/cyrillic (`science` + `russian-font`):
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig16.jpg" width="500">
 
+Turkish
+-------
+
+Turkish (`science` + `turkish-font`):
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig17.jpg" width="500">
+
 Color Cycles
 ============
 
