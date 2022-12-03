@@ -60,6 +60,7 @@ Installing SciencePlots manually
 
       ```python
       import matplotlib
+      import scienceplots
       print(matplotlib.get_configdir())
       ```
 
@@ -75,7 +76,8 @@ Using different fonts
    - SciencePlots uses the default serif font. If you would like to specify a different font, you can use:
 
       ```python
-      import matplotlib.pyplot as plt 
+      import matplotlib.pyplot as plt
+      import scienceplots
       plt.style.use('science')
       plt.rcParams.update({
           "font.family": "serif",   # specify font family here
@@ -93,6 +95,7 @@ Installing SciencePlots within Google Colab, IPython, Jupyter Notebooks, etc.
       ```python
       !pip install SciencePlots
       import matplotlib.pyplot as plt
+      import scienceplots
       plt.style.reload_library()
       plt.style.use('science')
       ```
