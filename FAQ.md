@@ -96,6 +96,6 @@ Installing SciencePlots within Google Colab, IPython, Jupyter Notebooks, etc.
       !pip install SciencePlots
       import matplotlib.pyplot as plt
       import scienceplots
-      plt.style.reload_library()
+
       plt.style.use('science')
       ```
