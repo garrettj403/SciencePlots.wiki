@@ -90,12 +90,14 @@ Using different fonts
 Installing SciencePlots within Google Colab, IPython, Jupyter Notebooks, etc.
 =============================================================================
 
-   - After installing SciencePlots within one of these environments, you may need to reload the Matplotlib style library. For example:
+After version ``2.0.0``, using SciencePlots is the same as explained above.
 
-      ```python
-      !pip install SciencePlots
-      import matplotlib.pyplot as plt
-      import scienceplots
+Prior to version ``2.0.0``, you may have had to reload the Matplotlib style library.
 
-      plt.style.use('science')
-      ```
+```
+    !pip install SciencePlots
+    import matplotlib.pyplot as plt
+    import scienceplots
+    plt.style.reload_library()
+    plt.style.use('science')
+```
