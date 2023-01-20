@@ -24,6 +24,9 @@ Installing Latex
 Installing CJK fonts
 ====================
 
+.. warning:
+   Currently Matplotlib has a problem with its font_manager module, so only Japanese can be used with this method. See #84, any contribution to the thread is welcome.
+
    - To use Chinese, Japanese or Korean fonts, you first need to install [Noto CJK Fonts](https://www.google.com/get/noto/help/cjk/). You can download and install these fonts from the given link or you can install them with a package manager:
 
       ```bash
