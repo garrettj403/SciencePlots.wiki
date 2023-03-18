@@ -36,11 +36,11 @@ The ``science`` + ``nature`` styles for Nature articles:
 Support for Other Languages
 ===========================
 
-CJK font styles have been deprecated in favour of other packages that maintain it actively.
-For example, make use [`mplfonts`](https://github.com/Clarmy/mplfonts)
-See issue #84.
-
-Till we get some more info, we will preserve this wiki section.
+> CJK font styles have been deprecated in favour of other packages that maintain it actively.
+> For example, make use [`mplfonts`](https://github.com/Clarmy/mplfonts)
+> See issue #84.
+>
+> Till we get some more info, we will preserve this wiki section.
 
 See the [FAQ](https://github.com/garrettj403/SciencePlots#faq) for information on installing CJK fonts.
 
