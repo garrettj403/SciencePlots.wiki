@@ -25,7 +25,13 @@ Installing CJK fonts
 ====================
 
 ### Warning:
-  Currently Matplotlib has a problem with its font_manager module, so only Japanese can be used with this method. See [issue#84](https://github.com/garrettj403/SciencePlots/issues/84), any contribution to the thread is welcome.
+
+> CJK font styles have been deprecated in favour of other packages that maintain it actively.
+> For example, make use [`mplfonts`](https://github.com/Clarmy/mplfonts)
+> See [issue#84](https://github.com/garrettj403/SciencePlots/issues/84).
+>
+> Till we get some more info, we will preserve this wiki section.
+
 
    - To use Chinese, Japanese or Korean fonts, you first need to install [Noto CJK Fonts](https://www.google.com/get/noto/help/cjk/). You can download and install these fonts from the given link or you can install them with a package manager:
 
