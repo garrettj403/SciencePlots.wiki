@@ -3,7 +3,11 @@ Basic Styles
 
 The ``science`` style:
 
-<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig01.jpg" width="500">
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig01a.jpg" width="500">
+
+The ``science`` + ``no-latex`` style:
+
+<img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig01b.jpg" width="500">
 
 The ``science`` + ``grid`` styles:
 
