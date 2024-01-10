@@ -13,7 +13,7 @@ Installing Latex
          sudo apt-get install dvipng texlive-latex-extra texlive-fonts-recommended cm-super
          ```
 
-   - Please see [Matplotlib's guide to using Latex for more troubleshooting tips](https://matplotlib.org/3.1.0/tutorials/text/usetex.html).
+   - Please see [Matplotlib's guide to using Latex for more troubleshooting tips](https://matplotlib.org/stable/users/explain/text/usetex.html).
 
    - If you don't want to install Latex, you can disable Latex by using:
 
