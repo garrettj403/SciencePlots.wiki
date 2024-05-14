@@ -5,7 +5,7 @@ Installing Latex
 
       - On MacOS, I recommend [MacTex](https://www.tug.org/mactex/). Make sure that this Latex installation is added to your path enviroment variable. See [this issue for more troubleshooting tips](https://github.com/garrettj403/SciencePlots/issues/18#issuecomment-752744850).
 
-      - On Windows, I recommend [MikTex](https://miktex.org/). Again, you have to add Latex to your path enviroment variable. See [this issue for more troubleshooting tips](https://github.com/garrettj403/SciencePlots/issues/9).
+      - On Windows, we recommend [TexLive](https://tug.org/texlive/). Previously, [MikTex](https://miktex.org/) was recommended [Issue#117](https://github.com/garrettj403/SciencePlots/issues/117). In any case, check Latex is in your path environment variable by running the `latex` command. See [this issue for more troubleshooting tips](https://github.com/garrettj403/SciencePlots/issues/9).
 
       - On Linux (Ubuntu), you can install Tex Live and the other requirements using:
 
