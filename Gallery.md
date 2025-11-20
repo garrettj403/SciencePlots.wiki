@@ -118,8 +118,7 @@ The ``light`` color cycle (9 colors):
 
 <img src="https://github.com/garrettj403/SciencePlots/raw/master/examples/figures/fig13.jpg" width="500">
 
-Discrete Rainbow
-****************
+### Discrete Rainbow
 
 There are 23 different cycles, with the name ``discrete-rainbow-<n>`` (``<n>`` ranges from 1 to 23, inclusive). The number defines the amount of unique colors in the cycle. Some examples below:
 
